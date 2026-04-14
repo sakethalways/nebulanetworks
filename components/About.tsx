@@ -31,11 +31,17 @@ export const About: React.FC<AboutProps> = ({ aboutText, profileImageUrl }) => {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 items-center mb-20">
             <div className="md:col-span-1 flex justify-center">
                  <div className="relative">
-                    <img 
-                        src={profileImageUrl || 'https://via.placeholder.com/256'} 
-                        alt="Saketh Muthyapuwar" 
-                        className="w-48 h-48 md:w-64 md:h-64 rounded-full object-cover border-4 border-purple-500 shadow-2xl relative z-10" 
-                    />
+                    {profileImageUrl ? (
+                        <img
+                            src={profileImageUrl}
+                            alt="Saketh Muthyapuwar"
+                            className="w-48 h-48 md:w-64 md:h-64 rounded-full object-cover border-4 border-purple-500 shadow-2xl relative z-10"
+                        />
+                    ) : (
+                        <div className="w-48 h-48 md:w-64 md:h-64 rounded-full border-4 border-purple-500 shadow-2xl relative z-10 bg-purple-900/50 flex items-center justify-center">
+                            <span className="text-5xl md:text-6xl font-bold text-purple-300">SM</span>
+                        </div>
+                    )}
                  </div>
             </div>
             <div className="md:col-span-2 bg-black/60 backdrop-blur-md p-6 rounded-lg">

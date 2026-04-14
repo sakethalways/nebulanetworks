@@ -26,7 +26,7 @@ export const Hero: React.FC<HeroProps> = ({ projectCount, scrollToProjects }) =>
         <div className="absolute top-0 left-0 w-full h-full bg-grid-purple-400/[0.1]"></div>
         
         <div className="z-10 relative flex flex-col items-center">
-            <h1 className="text-4xl md:text-6xl font-extrabold text-white tracking-tight leading-tight mb-4">
+            <h1 className="text-3xl sm:text-4xl md:text-6xl font-extrabold text-white tracking-tight leading-tight mb-4">
                 Turning Ideas into <span className="text-purple-400 text-glow">High-Performance</span> Web Experiences
             </h1>
             <p className="max-w-2xl mx-auto text-lg md:text-xl text-gray-300 mb-8">
